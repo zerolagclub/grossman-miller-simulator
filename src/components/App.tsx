@@ -104,6 +104,16 @@ export function App() {
             Based on Grossman, S.J. and Miller, M.H. (1988), "Liquidity and Market
             Structure," <em>The Journal of Finance</em>, Vol. 43, No. 3, pp. 617-633.
           </p>
+          <p className="mt-3">
+            <a
+              href="https://open.substack.com/pub/crypt0grapher/p/lecture-6-the-grossman-miller-market?r=16wfjc&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-400 hover:text-blue-300 underline"
+            >
+              Read the lecture on Substack
+            </a>
+          </p>
           <p className="mt-2 text-gray-500">
             Educational tool for understanding market microstructure
           </p>
